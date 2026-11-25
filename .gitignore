@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.DS_Store
+
+# generated artefacts
+runs/
+outputs/
+data_prepared/
+*.log
+
+# assets are linked / downloaded, never committed
+assets/
+configs/paths.env
+
+# feature / token dumps are large; keep only the scp lists
+data/funcodec/
+data_dpo/funcodec/
+data/**/*.npy
+data_dpo/**/*.npy
+
+# very large YGD / LRS3 *training* path lists (regenerate with dataprep/)
+data_dpo/dump/wavs/ygd_en_2spk_train_list/
+data_dpo/dump/wavs/lrs3_en_2spk_train_list/

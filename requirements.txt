@@ -1,0 +1,21 @@
+# Core runtime (training / inference)
+torch==2.3.1
+torchaudio==2.3.1
+numpy
+scipy
+soundfile==0.13.1
+librosa==0.11.0
+PyYAML==6.0.2
+tqdm==4.67.1
+opencv-python
+h5py==3.13.0
+kaldiio==2.18.1
+transformers==4.48.3
+# FunCodec is installed from source (see README), not from PyPI.
+
+# Evaluation (optional; install what you need)
+# onnxruntime        # DNSMOS
+# pandas             # metric aggregation / DNSMOS csv
+# jiwer              # WER
+# openai-whisper     # WER transcripts (pip install git+https://github.com/openai/whisper)
+# wespeaker          # WeSpeaker similarity
